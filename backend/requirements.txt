@@ -1,0 +1,17 @@
+flask
+flask-cors
+python-dotenv
+openai
+groq
+langchain
+langchain-community
+langchain-core
+langchain-groq
+langgraph
+faiss-cpu
+sentence-transformers
+pypdf
+pillow
+speechrecognition
+pydub
+sqlite-utils

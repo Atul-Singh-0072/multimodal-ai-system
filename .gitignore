@@ -1,0 +1,47 @@
+# ===== Secrets / config =====
+.env
+*.env
+backend/.env
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# ===== Databases =====
+*.db
+backend/database/*.db
+
+# ===== Uploaded files (user data) =====
+backend/uploads/pdfs/*
+backend/uploads/images/*
+backend/uploads/audio/*
+!backend/uploads/pdfs/.gitkeep
+!backend/uploads/images/.gitkeep
+!backend/uploads/audio/.gitkeep
+
+# ===== Node / frontend =====
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+*.local
+
+# ===== Editor / OS =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ===== Generated report / presentation outputs (reproducible from scripts) =====
+*.docx
+*.pptx
+_*.pdf
+
+# ===== Misc =====
+*.log
